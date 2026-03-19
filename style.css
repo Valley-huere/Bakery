@@ -38,6 +38,8 @@ header {
 }
 .element-menu {
     font-size: 23px;
+    color: #DBCEA5;
+    text-decoration: none;
 }
 .element-menu:hover {
     box-sizing: border-box;
@@ -85,6 +87,69 @@ footer {
     padding-top: 5px;
     display: flex;
     justify-content: center;
+}
+
+img{
+    height:250px;
+    width: 300px;
+    border-radius: 15%;
+    border: 2px solid #433b2b;
+    padding: 10px;
+}
+.gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-items: center;
+    gap:23px;
+    width: 72%;
+    margin: 0 auto;
+}
+.texts {
+    display: flex;
+    color: #433b2b;
+    justify-content: center;
+}
+.texts2{
+    color: #8A7650;
+    display: flex;
+    justify-content: center;
+}
+form {
+    border: 3px solid #6d6047;
+    border-radius: 15%;
+    width: 350px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: #c5c1b0;
+    color: #6d6047;
+    height: 400px;
+    gap: 10px;
+}
+.element-form {
+    width: 95%;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 5px;
+
+}
+input {
+   border-radius: 13%;
+   border: 2px dashed #59604d;
+   background-color: #c1ae8a;
+   color: #68624f;
+}
+.forms {
+    width: 95%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+.form label {
+    grid-column-start: 1;
+}
+.form input {
+    grid-column-start: 2;
 }
 @media (max-width:600px) {
      .menu {
